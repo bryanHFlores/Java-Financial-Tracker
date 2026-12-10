@@ -1,0 +1,23 @@
+# Compiled Java files
+bin/
+*.class
+out/
+build/
+target/
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Personal financial data
+expenses.txt
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
