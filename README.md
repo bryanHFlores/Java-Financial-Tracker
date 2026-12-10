@@ -24,19 +24,19 @@ This project was developed to apply object-oriented programming, data structures
 
 ### Graphical User Interface
 
-![Financial Tracker Dashboard](screenshots/dashboard.png)
+![Financial Tracker Dashboard](screenshots/image2.png)
 
 The graphical interface allows users to manage expenses, monitor their budget, and interact with the application's features without using the command line.
 
 ### Input Validation
 
-![Input Validation](screenshots/input-validation.png)
+![Input Validation](screenshots/image.png)
 
 The application provides error messages when invalid information is entered, helping prevent incorrect expense entries.
 
 ### Undo and Redo Demonstration
 
-![Undo and Redo Demonstration](screenshots/undo-redo.gif)
+![Undo and Redo Demonstration](screenshots/2026-12-1005-30-03-ezgif.com-optimize.gif)
 
 Users can reverse previous expense operations and restore undone operations. This functionality is implemented using two independent stacks.
 
